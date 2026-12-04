@@ -1,0 +1,23 @@
+# Web server
+# opentelemetry-api 1.46.0 FastAPI bilan mos emas (get_logger xatosi) — sayt "Internal Server Error" beradi.
+# Shuning uchun sinalgan versiyalar qotirib qo'yilgan. Yangilashdan oldin sinab ko'ring.
+fastapi>=0.110,<0.166
+opentelemetry-api>=1.44,<1.46
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9
+pydantic>=2.4,<3
+
+# Database
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+
+# PDF, HTTP, Audio, Translation
+# PyMuPDF 2.x o'zi bilan juda og'ir onnxruntime/numpy olib keladi (deploy sekin, xotira ko'p) — bizga kerak emas
+PyMuPDF>=1.24.3,<2
+httpx>=0.27,<1
+edge-tts>=7.0
+deep-translator>=1.11.4
+langdetect>=1.0.9
+
+# NeuronAI/Gemini ovozini (WAV) MP3 ga siqish — sekin internetda tez yuklanadi
+lameenc>=1.7
